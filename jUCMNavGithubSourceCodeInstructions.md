@@ -236,12 +236,20 @@ Reference: [Stack overflow](https://stackoverflow.com/questions/25222811/access-
 Solution:
 
   Step One: Open up Project > Properties
+
   [[img/Snip1.png]]
 
-  Step Two: Navigate to build path> libraries> then expand the libraries and double click on> Access rules there you set the permission Resolution : Accessible Rule  
+  Step Two: Navigate to build path> libraries> then expand the libraries and double click on> Access rules there you set the permission Resolution : Accessible Rule 
+ 
   [[img/Snip2.png]]
 
+  Step Three: Add the missing "API"
 
+  [[img/Snip3.png]]
+
+
+
+---
 
 Issue:“accessible from more than one module”
 
