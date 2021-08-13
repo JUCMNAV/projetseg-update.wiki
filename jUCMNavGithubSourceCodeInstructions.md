@@ -224,3 +224,36 @@ should be displayed in your repository
 
 [[img/26.PNG]]
 
+
+When you try to compile the project you might run into some difficulties. One being the Eclipse IDE facing import issues and java versions. Here is how we fixed it.
+
+---
+
+Issue: "Access restriction: The type 'Application' is not API..."
+
+Reference: [Stack overflow](https://stackoverflow.com/questions/25222811/access-restriction-the-type-application-is-not-api-restriction-on-required-l)
+
+Solution:
+
+  Step One: Open up Project > Properties
+
+  [[img/Snip1.png]]
+
+  Step Two: Navigate to build path> libraries> then expand the libraries and double click on> Access rules there you set the permission Resolution : Accessible Rule 
+ 
+  [[img/Snip2.png]]
+
+  Step Three: Add the missing "API"
+
+  [[img/Snip3.png]]
+
+
+
+---
+
+Issue:“accessible from more than one module”
+
+Reference: [Stack overflow](https://stackoverflow.com/questions/55571046/eclipse-is-confused-by-imports-accessible-from-more-than-one-module)
+
+
+
