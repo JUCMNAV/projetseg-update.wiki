@@ -1,5 +1,9 @@
 # Downloading and Installation
 
+## File
+
+To download the .jar eclipse plug in click [here](att/seg.jUCMNav_9.0.0.jar) 
+
 ## Installation Through the Update Site (Recommended)
 
   - Make sure you have Java 7 or 8 installed (especially on MacOS; JDK 7
