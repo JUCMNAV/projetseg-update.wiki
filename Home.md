@@ -6,7 +6,7 @@
   - <span class="twiki-macro N"></span> Port to the latest Eclipse and Java platforms
   - <span class="twiki-macro N"></span> Elimination of 8000+ warnings 
   - <span class="twiki-macro N"></span> Many thanks to Daniel Andreev for this work!
-  - **NOTE**: Releases 9.0.0 requires\* Eclipse 4.x. 
+  - **NOTE**: Releases 9.0.0 requires Eclipse 4.x. 
 
 [<img align = "right" src="img/widget.gif">](https://www.openhub.net/p/jucmnav?ref=Partner+Badge)
 
@@ -22,7 +22,6 @@ jUCMNav support Feature Models, as well as the visualization of
 scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
 
 <img align = "left" padding = 50 src = "img/ToolAnim.gif"> 
-
 
   - [Download v9.0.0](JUCMNavRelease900)
     <span class="twiki-macro N"></span>
