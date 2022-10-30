@@ -1,23 +1,12 @@
 # jUCMNav: Juice up your modelling!
-## [<img align = "left" src="img/downloadButton.png">](DownloadingAndInstallation)[jUCMNav v9.0.0 Release Notes (Latest stable, August 12, 2021)](JUCMNavRelease900)
+## [<img align = "left" src="img/downloadButton.png">](JUCMNavRelease900)[jUCMNav v9.0.0 Release Notes (Latest stable, August 12, 2021)](JUCMNavRelease900)
 
 <img align = "right" src="img/LogoFinal.gif">
 
-
-  - <span class="twiki-macro N"></span> Better support for the creation
-    of feature models
-  - <span class="twiki-macro N"></span> Aggregate contributions in goal
-    models
-  - <span class="twiki-macro N"></span> Initial support for CoURN
-    (Concern-Oriented User Requirements Notation)
-  - <span class="twiki-macro N"></span> Reusable elements in
-    feature/goal models of CoURN models
-  - <span class="twiki-macro N"></span> Evaluation of goal and feature
-    models with reused elements in a CoURN model
-  - <span class="twiki-macro N"></span> Updated URN Metamodel
-  - **NOTE**: Releases 7.0.0 requires\* Eclipse 4.x. For a version
-    compatible with Eclipse 3.x, please use [jUCMNav
-    v5.4.0](JUCMNavRelease540)
+  - <span class="twiki-macro N"></span> Port to the latest Eclipse and Java platforms
+  - <span class="twiki-macro N"></span> Elimination of 8000+ warnings 
+  - <span class="twiki-macro N"></span> Many thanks to Daniel Andreev for this work!
+  - **NOTE**: Releases 9.0.0 requires\* Eclipse 4.x. 
 
 [<img align = "right" src="img/widget.gif">](https://www.openhub.net/p/jucmnav?ref=Partner+Badge)
 
@@ -35,19 +24,10 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
 <img align = "left" padding = 50 src = "img/ToolAnim.gif"> 
 
 
-  - [Download v7.0.0](JUCMNavRelease700)
+  - [Download v9.0.0](JUCMNavRelease900)
     <span class="twiki-macro N"></span>
-  - [Requirements and Installation](DownloadingAndInstallation), with
-    [Demo](InstallationDemo)
   - [jUCMNav Online Help](HelpOnLine)
   - [jUCMNav Tutorials](JUCMNavTutorials)
-  - Feeling adventurous? Install our [Latest
-    Build](http://jucmnav.softwareengineering.ca/ccbuilds/artifacts/seg.jUCMNav/latest/)
-      - Save the .jar file to replace your
-        eclipse/plugins/seg.jUCMNav\_\*.jar plug-in
-  - [All Past
-    Builds](http://jucmnav.softwareengineering.ca/ccbuilds/artifacts/seg.jUCMNav/)
-
 
 ## Developer Information
 
@@ -88,16 +68,11 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
 
   - Update Site:
     <http://jucmnav.softwareengineering.ca/jucmnav/updatesite/>
-  - [jUCMNav BugZilla](http://jucmnav.softwareengineering.ca/bugzilla/)
-  - [jUCMNav GitHub](https://github.com/JUCMNAV)
-  - [jUCMNav statistics](http://www.eecs.uottawa.ca/~damyot/stats/) on
-    [StatSVN](http://www.statsvn.org):
-  - [jUCMNav statistics on
-    OpenHub](http://www.ohloh.net/projects/11712?p=jUCMNav)
+  - [jUCMNav Issues](https://github.com/JUCMNAV/projetseg-update/issues/)
+  - [jUCMNav GitHub](github.com/JUCMNAV/projetseg-update)
   - [User Requirements Notation](http://www.usecasemaps.org)
   - [URN Virtual Library](http://www.usecasemaps.org/pub)
   - [Original Software Engineering Capstone Project](SEG4910) (2005)
-
 
 ## External Reading Material
 
