@@ -8,7 +8,7 @@
   - <span class="twiki-macro N"></span> Many thanks to Daniel Andreev for this work!
   - **NOTE**: Releases 9.0.0 requires Eclipse 4.x. 
 
-[<img align = "right" src="img/widget.gif">](https://www.openhub.net/p/jucmnav?ref=Partner+Badge)
+<!-- [<img align = "right" src="img/widget.gif">](https://www.openhub.net/p/jucmnav?ref=Partner+Badge) -->
 
 ## jUCMNav - Eclipse plugin for the User Requirements Notation
 
