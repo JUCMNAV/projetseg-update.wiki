@@ -9,6 +9,8 @@ To install jUCMNav 9.0.0:
 > 1. Ctrl-N and create a new General -> Project
 > 1. From within that project, Ctrl-N and select jUCMNav -> Use Case Map / GRL Graph
 
+If version 9.0.0 does not work on your platform, consider reverting to version 7.0 instead, which should be sufficient for most contexts. Just replace the jar file with this one: https://bit.ly/jUCMNav700 
+
 See also [tutorials](https://github.com/JUCMNAV/projetseg-update/wiki/JUCMNavTutorials), and especially [this one](https://github.com/JUCMNAV/projetseg-update/wiki/att/jUCMNav_tutorial.zip)
 
 Documentation available at https://github.com/JUCMNAV/projetseg-update/wiki
