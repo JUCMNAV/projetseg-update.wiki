@@ -65,13 +65,13 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
 
 ## Developer/User Links
 
-  - Update Site:
-    <http://jucmnav.softwareengineering.ca/jucmnav/updatesite/>
+  - Update Site: Please note that <http://jucmnav.softwareengineering.ca/jucmnav/updatesite/> is **no longer accessible**. Please install jUCMNav manually as [instructed above](JUCMNavRelease900). 
   - [jUCMNav Issues](https://github.com/JUCMNAV/projetseg-update/issues/)
   - [jUCMNav GitHub](github.com/JUCMNAV/projetseg-update)
-  - [User Requirements Notation](http://www.usecasemaps.org)
+<!--  - [User Requirements Notation](http://www.usecasemaps.org)
   - [URN Virtual Library](http://www.usecasemaps.org/pub)
   - [Original Software Engineering Capstone Project](SEG4910) (2005)
+-->
 
 ## External Reading Material
 
